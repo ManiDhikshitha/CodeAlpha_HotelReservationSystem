@@ -1,0 +1,206 @@
+=========================================
+      HOTEL RESERVATION SYSTEM
+=========================================
+
+No saved data found. Initialized a fresh hotel with default rooms.
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 1
+
+Filter by category?
+1. All
+2. Standard
+3. Deluxe
+4. Suite
+Enter choice: 1
+
+================ AVAILABLE ROOMS ================
+Room #     Category     Price/Night    
+--------------------------------------------------
+101        STANDARD     $99.00         
+102        STANDARD     $99.00         
+103        STANDARD     $99.00         
+104        STANDARD     $99.00         
+201        DELUXE       $159.00        
+202        DELUXE       $159.00        
+203        DELUXE       $159.00        
+301        SUITE        $249.00        
+302        SUITE        $249.00        
+==================================================
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 2
+
+Filter by category?
+1. All
+2. Standard
+3. Deluxe
+4. Suite
+Enter choice: 2
+
+================ AVAILABLE ROOMS ================
+Room #     Category     Price/Night    
+--------------------------------------------------
+101        STANDARD     $99.00         
+102        STANDARD     $99.00         
+103        STANDARD     $99.00         
+104        STANDARD     $99.00         
+==================================================
+
+Enter room number to book (or 0 to cancel): 101
+Enter guest name: Diana
+Enter check-in date (yyyy-MM-dd): 2026-07-10
+Enter check-out date (yyyy-MM-dd): 2026-07-13
+
+Room 101 (STANDARD) x 3 night(s) = $297.00 total
+Proceed to payment? (y/n): y
+Enter 16-digit card number (simulation only, no real payment): 1234123412341234
+
+Processing payment of $297.00 ...
+Payment approved. Thank you!
+
+Booking confirmed!
+-------------------------------------------------
+Reservation ID : RES0001
+Guest Name     : Diana
+Room           : 101 (STANDARD)
+Check-In       : 2026-07-10
+Check-Out      : 2026-07-13
+Nights         : 3
+Total Cost     : $297.00
+Payment Status : PAID
+Booked On      : 2026-07-10
+-------------------------------------------------
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 4
+
+================ ALL BOOKINGS ================
+-------------------------------------------------
+Reservation ID : RES0001
+Guest Name     : Diana
+Room           : 101 (STANDARD)
+Check-In       : 2026-07-10
+Check-Out      : 2026-07-13
+Nights         : 3
+Total Cost     : $297.00
+Payment Status : PAID
+Booked On      : 2026-07-10
+-------------------------------------------------
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 5
+
+Enter reservation ID: RES00001
+Reservation not found.
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 5
+
+Enter reservation ID: RES0001
+-------------------------------------------------
+Reservation ID : RES0001
+Guest Name     : Diana
+Room           : 101 (STANDARD)
+Check-In       : 2026-07-10
+Check-Out      : 2026-07-13
+Nights         : 3
+Total Cost     : $297.00
+Payment Status : PAID
+Booked On      : 2026-07-10
+-------------------------------------------------
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 3
+
+Enter reservation ID to cancel: RES0001
+Reservation RES0001 cancelled successfully. Room is now available again.
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 4
+
+No bookings yet.
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 6
+Error saving data: hotel_data.txt (Permission denied)
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 7
+Error saving data: hotel_data.txt (Permission denied)
+
+Data saved. Goodbye!
+
+=== Code Execution Successful ===

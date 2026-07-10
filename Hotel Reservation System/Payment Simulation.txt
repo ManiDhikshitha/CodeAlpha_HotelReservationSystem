@@ -1,0 +1,135 @@
+=========================================
+      HOTEL RESERVATION SYSTEM
+=========================================
+
+No saved data found. Initialized a fresh hotel with default rooms.
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 2
+
+Filter by category?
+1. All
+2. Standard
+3. Deluxe
+4. Suite
+Enter choice: 4
+
+================ AVAILABLE ROOMS ================
+Room #     Category     Price/Night    
+--------------------------------------------------
+301        SUITE        $249.00        
+302        SUITE        $249.00        
+==================================================
+
+Enter room number to book (or 0 to cancel): 0
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 1
+
+Filter by category?
+1. All
+2. Standard
+3. Deluxe
+4. Suite
+Enter choice: 4
+
+================ AVAILABLE ROOMS ================
+Room #     Category     Price/Night    
+--------------------------------------------------
+301        SUITE        $249.00        
+302        SUITE        $249.00        
+==================================================
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 2
+
+Filter by category?
+1. All
+2. Standard
+3. Deluxe
+4. Suite
+Enter choice: 4
+
+================ AVAILABLE ROOMS ================
+Room #     Category     Price/Night    
+--------------------------------------------------
+301        SUITE        $249.00        
+302        SUITE        $249.00        
+==================================================
+
+Enter room number to book (or 0 to cancel): 302
+Enter guest name: Micah
+Enter check-in date (yyyy-MM-dd): 2026-06-30
+Enter check-out date (yyyy-MM-dd): 2026-07-02
+
+Room 302 (SUITE) x 2 night(s) = $498.00 total
+Proceed to payment? (y/n): y
+Enter 16-digit card number (simulation only, no real payment): 1234567812345678
+
+Processing payment of $498.00 ...
+Payment approved. Thank you!
+
+Booking confirmed!
+-------------------------------------------------
+Reservation ID : RES0001
+Guest Name     : Micah
+Room           : 302 (SUITE)
+Check-In       : 2026-06-30
+Check-Out      : 2026-07-02
+Nights         : 2
+Total Cost     : $498.00
+Payment Status : PAID
+Booked On      : 2026-07-10
+-------------------------------------------------
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 6
+Error saving data: hotel_data.txt (Permission denied)
+
+----------------- MENU -----------------
+1. Search Available Rooms
+2. Book a Room
+3. Cancel a Reservation
+4. View All Bookings
+5. View Booking by Reservation ID
+6. Save Data
+7. Save & Exit
+------------------------------------------
+Enter your choice: 7
+Error saving data: hotel_data.txt (Permission denied)
+
+Data saved. Goodbye!
+
+=== Code Execution Successful ===
